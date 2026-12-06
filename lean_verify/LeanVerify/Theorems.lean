@@ -1,0 +1,8 @@
+import LeanVerify.Refinement
+namespace LeanVerify
+#print axioms vaucanson_duck_automaton_reentrancy_blocked
+#print axioms vaucanson_duck_automaton_underpaid_rejected
+#print axioms vaucanson_duck_automaton_zero_owner_rejected
+#print axioms vaucanson_duck_automaton_mint_preserves_cap
+#print axioms vaucanson_duck_automaton_mint_conserves_supply_diff
+end LeanVerify
